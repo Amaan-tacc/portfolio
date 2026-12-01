@@ -1,16 +1,16 @@
 window.PORTFOLIO = {
   "brand": "amaanity",
-  "name": "Amaan",
+  "name": "Muhammad Amaan",
   "headline": [
     "Ideas into",
     "action."
   ],
-  "tagline": "Design & creative direction",
-  "intro": "Amaanity is an independent design studio for brands, publishers and creative teams. We bring the right designers together and take your project from brief to final files.",
-  "about": "I’m Muhammad Amaan, founder and creative lead at Amaanity. I work directly with clients and lead a team of designers across branding, books, educational materials, print, game art and illustration. I stay involved in the brief, creative direction, reviews and delivery, so you have one person keeping the work connected.",
+  "tagline": "Senior Graphic Designer & Production Lead",
+  "intro": "I design brand and print systems, lead creative teams, and keep production moving—from the first brief to final delivery.",
+  "about": "I’m Muhammad Amaan, a designer and production lead based in Lahore. My work combines hands-on design with team direction, client communication, and delivery across digital products, publishing, and games.",
   "email": "amaan@amaanity.com",
   "linkedin": "https://www.linkedin.com/in/muhammad-amaan-79bb28204/",
-  "resume": "",
+  "resume": "/assets/resumes/Amaans-Resume.pdf?v=20261202",
   "home": {
     "areasIntro": "Three ways I help a project move forward.",
     "aboutTitle": "The person behind the delivery.",
@@ -36,10 +36,10 @@ window.PORTFOLIO = {
     "tools": [
       "Photoshop",
       "Illustrator",
+      "Figma",
+      "Jira",
       "Trello",
-      "Excel",
-      "GameAnalytics",
-      "AI-assisted workflow"
+      "Excel"
     ],
     "clients": "Identity, print and product communication with a clear direction from the start.",
     "employers": "Creative leadership and project coordination that connect clients, designers and developers."
@@ -680,16 +680,16 @@ window.PORTFOLIO = {
   "caseStudy": {},
   "aboutSections": [
     {
-      "title": "Design and visual direction",
-      "text": "I design identities, guidelines, packaging and product visuals myself. That experience helps me give specific feedback and make practical creative decisions when I’m leading a team."
+      "title": "Hands-on design",
+      "text": "Brand identities, educational books, print layouts, and digital communication. I turn a brief into a clear visual system."
     },
     {
-      "title": "Client and team coordination",
-      "text": "For QuickGrade, I worked between the client, one UI designer and two developers: clarifying requirements, coordinating revisions and checking workflows. For educational publishing, I directed two designers and a helper through briefs, page reviews and delivery."
+      "title": "Creative team leadership",
+      "text": "At AS Group, I led six designers and content managers—setting priorities, reviewing work, and guiding revisions."
     },
     {
-      "title": "Long-term client work",
-      "text": "My work with education clients spans more than a year, across books, brochures, posters and banners. Returning work means understanding the context, carrying decisions forward and staying consistent as new needs arrive."
+      "title": "Production coordination",
+      "text": "As a Game Producer at Game District, I coordinate artists, designers, developers, and QA through handoffs, blockers, and releases."
     }
   ],
   "filters": [
@@ -722,22 +722,30 @@ window.PORTFOLIO = {
     "hours": "Every day, 12–9 pm PKT (UTC+5)",
     "opens": "12:00:00+05:00",
     "closes": "21:00:00+05:00",
-    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ]
   },
   "services": [
     {
       "id": "brand-identity",
-      "title": "Brand Identity",
-      "description": "Logo design, visual identity systems, brand guidelines and packaging for a consistent presence across every touchpoint.",
-      "intro": "A visual identity your business can use consistently, from its first impression to its everyday materials.",
+      "title": "Brand identity",
+      "description": "Identity systems, guidelines, packaging, and visual consistency.",
+      "intro": "I design identities and translate them into practical applications.",
       "deliverables": [
         "Logo design and logo variations",
         "Colour, typography and visual systems",
         "Brand guidelines and practical applications",
         "Packaging and label design"
       ],
-      "process": "We start with your audience, positioning and existing materials. We develop a visual direction, refine it with your feedback and deliver organised files and guidelines for your team.",
-      "brief": "Tell us what your business does, who it serves, what needs to change and where the identity will be used.",
+      "process": "I developed the identity and brand guidelines for WestVue and created application mockups for EnnoShi.",
+      "brief": "Identity & guidelines",
       "projects": [
         "brand-01",
         "enno-01",
@@ -748,34 +756,34 @@ window.PORTFOLIO = {
     },
     {
       "id": "books-educational-design",
-      "title": "Books & Educational Design",
-      "description": "Book covers, interior layout, typesetting, illustrations and learning materials, with proofreading and print-ready delivery.",
-      "intro": "Books and learning materials designed to be clear, consistent and ready for production.",
+      "title": "Publishing & education",
+      "description": "Book layouts, learning materials, and coordinated design delivery.",
+      "intro": "I direct publishing work and keep multi-format collections consistent.",
       "deliverables": [
         "Book covers and interior layout",
         "Typesetting and page systems",
         "Original illustrations and educational graphics",
         "Proofreading, print-ready PDFs and printer coordination"
       ],
-      "process": "We review the manuscript, audience and format before setting the page direction. Our team builds the layouts, works through reviews and checks the final files against the agreed production requirements.",
-      "brief": "Share a manuscript or sample pages, the intended readers, page count, language, trim size and delivery date.",
+      "process": "I clarified briefs, assigned work to two designers and a helper, reviewed pages, and managed revisions and final delivery.",
+      "brief": "Creative direction & review",
       "projects": [
         "lead-01"
       ]
     },
     {
       "id": "print-design",
-      "title": "Print Design",
-      "description": "Brochures, posters, banners, menus and stationery designed as a coordinated set, with print-ready artwork and printer coordination.",
-      "intro": "Printed materials that communicate clearly and work together across formats.",
+      "title": "Print & information design",
+      "description": "Posters, brochures, menus, signage, and technical documents.",
+      "intro": "I organise content into layouts that are clear at the right size and viewing distance.",
       "deliverables": [
         "Brochures, booklets and menus",
         "Posters, banners and standees",
         "Stationery and branded print materials",
         "Print-ready artwork and printer coordination"
       ],
-      "process": "We plan the hierarchy around your message and viewing distance, adapt the design to the required formats and check sizes, bleed and export settings with your printer’s specifications.",
-      "brief": "Send your copy, brand assets, required sizes, quantities, printer specifications and deadline.",
+      "process": "I designed the café menus and technical document layouts myself. Other publishing and print work combines my direction with team execution.",
+      "brief": "Layout & production",
       "projects": [
         "print-01",
         "menu-01",
@@ -785,32 +793,32 @@ window.PORTFOLIO = {
     },
     {
       "id": "game-art-assets",
-      "title": "Game Art & Assets",
-      "description": "2D and 3D game art, character design, complete character models, environments and props for game teams.",
-      "intro": "Art support for game teams, from visual development to characters and environments.",
+      "title": "Game production",
+      "description": "Cross-functional coordination from concept to release.",
+      "intro": "I connect visual requirements, development work, and production priorities.",
       "deliverables": [
-        "2D art and visual development",
-        "Character design and complete 3D models",
-        "Environment art and props",
-        "Game UI, icons and animation, scoped to your project"
+        "Production planning",
+        "Visual handoffs",
+        "Blocker and dependency tracking",
+        "Cross-functional reviews"
       ],
-      "process": "Our game artists bring experience from mobile game companies. We agree the style, asset list and technical requirements with your team, review the work in stages and prepare the agreed formats for handoff.",
-      "brief": "Share the game concept, style references, engine, target platform and asset list. Include polygon budgets, texture sizes, rigging or animation requirements where relevant.",
+      "process": "At Game District, I coordinate artists, designers, developers, and QA, track dependencies, and review post-launch feedback.",
+      "brief": "Coordination, not an individual art credit",
       "projects": []
     },
     {
       "id": "illustration",
-      "title": "Illustration",
-      "description": "Original illustrations for books, educational materials, brands and games, developed around the audience and use.",
-      "intro": "Original artwork shaped around your story, audience and format.",
+      "title": "Art direction",
+      "description": "Visual references, consistent styles, and constructive design reviews.",
+      "intro": "I use my design background to give clear direction to specialist artists.",
       "deliverables": [
-        "Book and educational illustrations",
-        "Characters and narrative artwork",
-        "Brand and campaign illustrations",
-        "Artwork adapted to digital and print formats"
+        "Visual direction",
+        "Style references",
+        "Design reviews",
+        "Illustration and layout coordination"
       ],
-      "process": "We agree a style using your references and intended use, develop sketches for feedback and refine approved artwork into final files. The scope includes the number of pieces, revisions and required formats.",
-      "brief": "Tell us what the artwork needs to explain or express. Share style references, the number of illustrations, sizes and intended uses.",
+      "process": "My publishing work includes coordinating illustrated educational materials and checking how artwork works with the page design.",
+      "brief": "Direction & collaboration",
       "projects": []
     }
   ]
