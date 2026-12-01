@@ -48,10 +48,10 @@ for(const page of pages){
  const canonical=publicRoot+page.path;
  const preview=publicRoot+'assets/seo/'+(page.project?page.project.id:'amaanity')+'.jpg';
  const json={'@context':'https://schema.org','@graph':[person,{'@type':'WebSite','@id':origin+base+'#website',url:origin+base,name:'Amaanity',inLanguage:'en',publisher:{'@id':person['@id']}},{'@type':page.project?'CreativeWork':page.path==='about/'?'AboutPage':page.path==='contact/'?'ContactPage':'WebPage','@id':canonical+'#page',url:canonical,name:page.title,description:page.description,inLanguage:'en',isPartOf:{'@id':origin+base+'#website'},...(page.project?{contributor:{'@id':person['@id']},image:preview}:{about:{'@id':person['@id']}})}]};
- // All mirrors identify the Hostinger domain as the primary website.
+ // This personal portfolio has its own canonical subdomain.
  json['@graph'].push(studio);
  const website=json['@graph'].find(n=>n['@type']==='WebSite');website['@id']=publicRoot+'#website';website.url=publicRoot;website.publisher={'@id':studio['@id']};
- website.alternateName='amaanity.com';
+ website.alternateName='portfolio.amaanity.com';
  const pageNode=json['@graph'].find(n=>n['@id']===canonical+'#page');pageNode.isPartOf={'@id':website['@id']};
  if(!page.project)pageNode.about={'@id':studio['@id']};
  if(page.path==='contact/'||page.path==='')pageNode.mainEntity={'@id':studio['@id']};
