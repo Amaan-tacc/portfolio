@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://amaanity.com/sitemap.xml
+Sitemap: https://portfolio.amaanity.com/sitemap.xml

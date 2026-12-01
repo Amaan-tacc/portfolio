@@ -6,9 +6,9 @@ import {parseHTML, Event} from 'linkedom';
 import * as cssTree from 'css-tree';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../docs');
-const origin='https://amaan-tacc.github.io';
-const base='/portfolio/';
-const publicRoot='https://amaanity.com/';
+const origin='https://portfolio.amaanity.com';
+const base='/';
+const publicRoot='https://portfolio.amaanity.com/';
 const read=name=>fs.readFileSync(path.join(root,name),'utf8');
 for(const name of ['style.css','fonts.css'])cssTree.parse(read(name),{onParseError(error){throw new Error(`${name}: ${error.message}`);}});
 if(!read('style.css').trimStart().startsWith(':root{'))throw new Error('The light-mode palette must be the first valid CSS rule.');

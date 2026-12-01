@@ -51,7 +51,7 @@ window.PORTFOLIO = {
       "title": "Creating Talents",
       "area": "leadership",
       "type": "Publishing & creative delivery",
-      "image": "/portfolio/assets/work/academic-interior-mockup.webp",
+      "image": "/assets/work/academic-interior-mockup.webp",
       "role": "Amaan: client coordination, creative direction, review & delivery. Design execution: team.",
       "scope": "Books · Brochure · Teaching materials",
       "summary": "Coordinating a family of education books and communication materials.",
@@ -77,37 +77,37 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/academic-interior-mockup.webp",
+          "src": "/assets/work/academic-interior-mockup.webp",
           "caption": "Exam content and study-skills exercises, presented as open books.",
           "kind": "Presentation mockup",
           "label": "Academic interiors"
         },
         {
-          "src": "/portfolio/assets/work/happy-interior-mockup.webp",
+          "src": "/assets/work/happy-interior-mockup.webp",
           "caption": "Learning objectives, discussion prompts and exercises in the Happy Vibes workbook.",
           "kind": "Presentation mockup",
           "label": "Workbook interiors"
         },
         {
-          "src": "/portfolio/assets/work/happy-spread-original.webp",
+          "src": "/assets/work/happy-spread-original.webp",
           "caption": "Read the original interior spread: lesson hierarchy, colour-coded exercises and reflection space.",
           "kind": "Original artwork",
           "label": "Original spread"
         },
         {
-          "src": "/portfolio/assets/work/books-covers-mockup.webp",
+          "src": "/assets/work/books-covers-mockup.webp",
           "caption": "A family of covers across three education programmes.",
           "kind": "Presentation mockup",
           "label": "Cover collection"
         },
         {
-          "src": "/portfolio/assets/work/brochure-mockup.webp",
+          "src": "/assets/work/brochure-mockup.webp",
           "caption": "The broader offer presented through a brochure cover and interior spread.",
           "kind": "Presentation mockup",
           "label": "Brochure"
         },
         {
-          "src": "/portfolio/assets/work/01_Creating_Talents/18.webp",
+          "src": "/assets/work/01_Creating_Talents/18.webp",
           "caption": "Original brochure spread: programme information, photography and supporting benefits.",
           "kind": "Original artwork",
           "label": "Original artwork"
@@ -125,7 +125,7 @@ window.PORTFOLIO = {
       "title": "QuickGrade",
       "area": "digital",
       "type": "Product direction & coordination",
-      "image": "/portfolio/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
+      "image": "/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
       "role": "Amaan: project management, requirements, client communication & workflow review. UI design: designer. Development: two developers.",
       "scope": "Requirements · UI direction · Organisation workflows · Testing",
       "summary": "Turning assessment requirements into a connected product workflow.",
@@ -151,19 +151,19 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
+          "src": "/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
           "label": "Teacher dashboard",
           "caption": "Teacher dashboard design: uploaded tests, grading status, performance and pending reviews in one view.",
           "kind": "Figma interface design"
         },
         {
-          "src": "/portfolio/assets/work/quickgrade/quickgrade-upload-v4.webp",
+          "src": "/assets/work/quickgrade/quickgrade-upload-v4.webp",
           "label": "Upload & assess",
           "caption": "The upload design brings student work, the test and supporting elaborations into one workflow.",
           "kind": "Figma interface design"
         },
         {
-          "src": "/portfolio/assets/work/quickgrade/quickgrade-review-v4.webp",
+          "src": "/assets/work/quickgrade/quickgrade-review-v4.webp",
           "label": "Review & feedback",
           "caption": "The review design connects answers, expected responses, AI suggestions and comments.",
           "kind": "Figma interface design"
@@ -194,7 +194,7 @@ window.PORTFOLIO = {
       "title": "WestVue",
       "area": "design",
       "type": "Identity system",
-      "image": "/portfolio/assets/work/02_WestVue/08.webp",
+      "image": "/assets/work/02_WestVue/08.webp",
       "role": "Identity design, brand guidelines & mockups: Amaan.",
       "scope": "Logo · Guidelines · Applications",
       "summary": "A coherent visual language across identity, guidance and applications.",
@@ -220,43 +220,43 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/02_WestVue/08.webp",
+          "src": "/assets/work/02_WestVue/08.webp",
           "caption": "Stationery application.",
           "kind": "Designer-created mockup",
           "label": "Identity in use"
         },
         {
-          "src": "/portfolio/assets/work/02_WestVue/09.webp",
+          "src": "/assets/work/02_WestVue/09.webp",
           "caption": "Identity in an outdoor display context.",
           "kind": "Designer-created mockup",
           "label": "Brand applications"
         },
         {
-          "src": "/portfolio/assets/work/02_WestVue/10.webp",
+          "src": "/assets/work/02_WestVue/10.webp",
           "caption": "Primary identity and contrasting colour versions.",
           "kind": "Original artwork",
           "label": "Identity artwork"
         },
         {
-          "src": "/portfolio/assets/work/02_WestVue/04.webp",
+          "src": "/assets/work/02_WestVue/04.webp",
           "caption": "Typography: a defined primary typeface.",
           "kind": "Original artwork",
           "label": "Guidelines"
         },
         {
-          "src": "/portfolio/assets/work/02_WestVue/05.webp",
+          "src": "/assets/work/02_WestVue/05.webp",
           "caption": "Colour palette and tonal range.",
           "kind": "Original artwork",
           "label": "Brand details"
         },
         {
-          "src": "/portfolio/assets/work/02_WestVue/07.webp",
+          "src": "/assets/work/02_WestVue/07.webp",
           "caption": "A stationery family built around the same identity.",
           "kind": "Designer-created mockup",
           "label": "Application mockup"
         },
         {
-          "src": "/portfolio/assets/work/02_WestVue/03.webp",
+          "src": "/assets/work/02_WestVue/03.webp",
           "caption": "Guidance for using the submark at smaller sizes.",
           "kind": "Original artwork",
           "label": "Logo artwork"
@@ -273,7 +273,7 @@ window.PORTFOLIO = {
       "title": "De Fontein · Learning in print",
       "area": "design",
       "type": "School communication & team delivery",
-      "image": "/portfolio/assets/work/banners-mockup.webp",
+      "image": "/assets/work/banners-mockup.webp",
       "role": "Amaan: client coordination and creative direction, with team contribution across the school materials. Educational content is credited in the original artwork.",
       "scope": "Teaching posters · Project banners · Print communication",
       "summary": "A shared visual approach for classroom posters and project banners.",
@@ -299,31 +299,31 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/banners-mockup.webp",
+          "src": "/assets/work/banners-mockup.webp",
           "caption": "Two project banners with one shared information hierarchy.",
           "kind": "Presentation mockup",
           "label": "Project banners"
         },
         {
-          "src": "/portfolio/assets/work/maths-poster-mockup.webp",
+          "src": "/assets/work/maths-poster-mockup.webp",
           "caption": "The percentages poster in a classroom-wall presentation.",
           "kind": "Presentation mockup",
           "label": "Classroom poster"
         },
         {
-          "src": "/portfolio/assets/work/maths-poster-original.webp",
+          "src": "/assets/work/maths-poster-original.webp",
           "caption": "Original percentages poster, including the educational-content attribution.",
           "kind": "Original artwork",
           "label": "Original poster"
         },
         {
-          "src": "/portfolio/assets/work/01_Creating_Talents/15.webp",
+          "src": "/assets/work/01_Creating_Talents/15.webp",
           "caption": "Project banner: profession, brief and final deliverable.",
           "kind": "Original artwork",
           "label": "Print artwork"
         },
         {
-          "src": "/portfolio/assets/work/01_Creating_Talents/16.webp",
+          "src": "/assets/work/01_Creating_Talents/16.webp",
           "caption": "The same banner structure applied to a different brief.",
           "kind": "Original artwork",
           "label": "Additional materials"
@@ -341,7 +341,7 @@ window.PORTFOLIO = {
       "title": "Copacetic Connections",
       "area": "design",
       "type": "Brand repositioning",
-      "image": "/portfolio/assets/work/mockups-v2/copacetic-glass-sign.webp",
+      "image": "/assets/work/mockups-v2/copacetic-glass-sign.webp",
       "role": "Identity and application design: Amaanity.",
       "scope": "Identity · Concepts · Applications",
       "summary": "Moving beyond a niche while keeping familiar brand cues.",
@@ -367,19 +367,19 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/mockups-v2/copacetic-glass-sign.webp",
+          "src": "/assets/work/mockups-v2/copacetic-glass-sign.webp",
           "label": "Glass signage",
           "caption": "The existing identity applied to a conceptual consulting-office glass entrance.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/copacetic-mockup.webp",
+          "src": "/assets/work/copacetic-mockup.webp",
           "label": "Stationery",
           "caption": "A conceptual stationery set using the thumb-led identity and its coral and teal palette.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/03_Copacetic_Connections/05.webp",
+          "src": "/assets/work/03_Copacetic_Connections/05.webp",
           "label": "Branded totes",
           "caption": "The supplied tote mockup shows the circular identity on two colour variants.",
           "kind": "Designer-created mockup"
@@ -397,7 +397,7 @@ window.PORTFOLIO = {
       "title": "FAR Organics",
       "area": "design",
       "type": "Packaging family",
-      "image": "/portfolio/assets/work/packaging-mockup.webp",
+      "image": "/assets/work/packaging-mockup.webp",
       "role": "Selected packaging design from Amaanity’s archive.",
       "scope": "Oil · Clay · Gel labels",
       "summary": "A recognisable family with distinct product variants.",
@@ -423,19 +423,19 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/packaging-mockup.webp",
+          "src": "/assets/work/packaging-mockup.webp",
           "label": "Pump-bottle collection",
           "caption": "Cherry, chocolate and lavender label designs presented on conceptual pump bottles.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/mockups-v2/far-clay-jars.webp",
+          "src": "/assets/work/mockups-v2/far-clay-jars.webp",
           "label": "Clay jars",
           "caption": "The original Bentonite Clay lid artwork presented on conceptual amber jars.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/mockups-v2/far-aloe-jars.webp",
+          "src": "/assets/work/mockups-v2/far-aloe-jars.webp",
           "label": "Aloe gel jars",
           "caption": "The original Aloe Vera Gel label presented in a conceptual product scene.",
           "kind": "Presentation mockup"
@@ -454,7 +454,7 @@ window.PORTFOLIO = {
       "title": "EnnoShi",
       "area": "design",
       "type": "Brand applications",
-      "image": "/portfolio/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
+      "image": "/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
       "role": "Identity, brand guidelines & mockups: Amaan.",
       "scope": "Identity · Packaging · Applications",
       "summary": "Extending one identity across product and communication formats.",
@@ -480,19 +480,19 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
+          "src": "/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
           "label": "Retail cartons",
           "caption": "A conceptual carton pair using the existing EnnoShi identity and packaging direction.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/04_EnnoShi/05.webp",
+          "src": "/assets/work/04_EnnoShi/05.webp",
           "label": "Business cards",
           "caption": "The supplied business-card mockup carries the identity across positive and negative treatments.",
           "kind": "Designer-created mockup"
         },
         {
-          "src": "/portfolio/assets/work/mockups-v2/ennoshi-showroom-sign.webp",
+          "src": "/assets/work/mockups-v2/ennoshi-showroom-sign.webp",
           "label": "Showroom signage",
           "caption": "The existing identity visualised as dimensional lettering in a conceptual showroom entrance.",
           "kind": "Presentation mockup"
@@ -511,7 +511,7 @@ window.PORTFOLIO = {
       "title": "Bluoom",
       "area": "design",
       "type": "Brand identity & applications",
-      "image": "/portfolio/assets/work/mockups-v2/bluoom-reception-sign.webp",
+      "image": "/assets/work/mockups-v2/bluoom-reception-sign.webp",
       "role": "Amaan: visual identity design and presentation mockups.",
       "scope": "Identity · Stationery · Merchandise",
       "summary": "A distinctive mark carried across everyday brand materials.",
@@ -537,19 +537,19 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/mockups-v2/bluoom-reception-sign.webp",
+          "src": "/assets/work/mockups-v2/bluoom-reception-sign.webp",
           "label": "Reception signage",
           "caption": "The existing Bluoom identity visualised as dimensional reception signage in a conceptual agency interior.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/08_Bluoom_Reserve/03.webp",
+          "src": "/assets/work/08_Bluoom_Reserve/03.webp",
           "label": "Branded caps",
           "caption": "The supplied merchandise mockup uses the wordmark and symbol at different scales.",
           "kind": "Designer-created mockup"
         },
         {
-          "src": "/portfolio/assets/work/08_Bluoom_Reserve/02.webp",
+          "src": "/assets/work/08_Bluoom_Reserve/02.webp",
           "label": "Business cards",
           "caption": "The supplied business-card mockup shows the identity across front and back applications.",
           "kind": "Designer-created mockup"
@@ -567,7 +567,7 @@ window.PORTFOLIO = {
       "title": "Café menu design",
       "area": "design",
       "type": "Menu & information design",
-      "image": "/portfolio/assets/work/mockups-v3/cafe-menu-pair.webp",
+      "image": "/assets/work/mockups-v3/cafe-menu-pair.webp",
       "role": "Amaan: menu layout, typography and visual design. Designed independently.",
       "scope": "Menu system · Typography · Print layouts",
       "summary": "Helping customers find their drink, compare options and read prices at a glance.",
@@ -593,19 +593,19 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/mockups-v3/cafe-menu-pair.webp",
+          "src": "/assets/work/mockups-v3/cafe-menu-pair.webp",
           "label": "The menu system",
           "caption": "Hot and iced drinks pages presented together as conceptual printed menus.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/mockups-v3/cafe-menu-table.webp",
+          "src": "/assets/work/mockups-v3/cafe-menu-table.webp",
           "label": "At the table",
           "caption": "The original hot-drinks layout shown in a conceptual café tabletop presentation.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/mockups-v3/cafe-menu-detail.webp",
+          "src": "/assets/work/mockups-v3/cafe-menu-detail.webp",
           "label": "Iced drinks, up close",
           "caption": "A closer print presentation of the category structure, photography and price alignment.",
           "kind": "Presentation mockup"
@@ -624,7 +624,7 @@ window.PORTFOLIO = {
       "title": "Technical product guides",
       "area": "design",
       "type": "Technical communication & document design",
-      "image": "/portfolio/assets/work/mockups-v3/technical-overview.webp",
+      "image": "/assets/work/mockups-v3/technical-overview.webp",
       "role": "Amaan: document layout and visual design. Designed independently; product brands and technical content belong to their respective owners.",
       "scope": "Product overview · Quick-start guide · Page hierarchy",
       "summary": "Making dense product information easier to navigate through layout and visual hierarchy.",
@@ -650,19 +650,19 @@ window.PORTFOLIO = {
       },
       "gallery": [
         {
-          "src": "/portfolio/assets/work/mockups-v3/technical-overview.webp",
+          "src": "/assets/work/mockups-v3/technical-overview.webp",
           "label": "Product overview",
           "caption": "The original NGINX for Azure overview shown as a conceptual printed product sheet.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/mockups-v3/technical-guide.webp",
+          "src": "/assets/work/mockups-v3/technical-guide.webp",
           "label": "Guide & setup",
           "caption": "Quick-start and prerequisites pages presented as a conceptual printed document spread.",
           "kind": "Presentation mockup"
         },
         {
-          "src": "/portfolio/assets/work/mockups-v3/technical-desk.webp",
+          "src": "/assets/work/mockups-v3/technical-desk.webp",
           "label": "Technical reference",
           "caption": "A closer editorial presentation of the supplied quick-start layout and architecture information.",
           "kind": "Presentation mockup"
