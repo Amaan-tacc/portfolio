@@ -18,4 +18,4 @@ The website follows the device colour scheme until a visitor manually chooses a 
 
 Do not publish the `.openai` hosting folder or credentials. No credentials are included here.
 
-The only resume linked from the website is **Amaan's Resume**, the Project Coordinator version. See [QA and optimization](QA_AND_OPTIMIZATION.md) for the latest verification.
+The only resume on the website is **Amaan's Resume**, the general version (Senior Graphic Designer & Production Lead). See [QA and optimization](QA_AND_OPTIMIZATION.md) for the latest verification.

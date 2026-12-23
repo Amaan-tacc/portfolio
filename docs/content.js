@@ -6,11 +6,11 @@ window.PORTFOLIO = {
     "action."
   ],
   "tagline": "Senior Graphic Designer & Production Lead",
-  "intro": "I design brand and print systems, lead creative teams, and keep production moving—from the first brief to final delivery.",
-  "about": "I’m Muhammad Amaan, a designer and production lead based in Lahore. My work combines hands-on design with team direction, client communication, and delivery across digital products, publishing, and games.",
+  "intro": "I’m Muhammad Amaan. I design brands, packaging, print, social posts and shop listings, and I lead the team when a job needs more than one designer.",
+  "about": "I’m Muhammad Amaan, a designer and production lead based in Lahore. I’ve worked on brands, packaging, books, print and online shops, and I’ve led the designers, developers and content people around them.",
   "email": "amaan@amaanity.com",
   "linkedin": "https://www.linkedin.com/in/muhammad-amaan-79bb28204/",
-  "resume": "/assets/resumes/Amaans-Resume.pdf?v=20261202",
+  "resume": "/assets/resumes/Amaans-Resume.pdf?v=20261223",
   "home": {
     "areasIntro": "Three ways I help a project move forward.",
     "aboutTitle": "The person behind the delivery.",
@@ -37,9 +37,9 @@ window.PORTFOLIO = {
       "Photoshop",
       "Illustrator",
       "Figma",
-      "Jira",
-      "Trello",
-      "Excel"
+      "Canva",
+      "Premier Pro",
+      "Jira"
     ],
     "clients": "Identity, print and product communication with a clear direction from the start.",
     "employers": "Creative leadership and project coordination that connect clients, designers and developers."
@@ -47,147 +47,130 @@ window.PORTFOLIO = {
   "areas": [],
   "projects": [
     {
-      "id": "lead-01",
-      "title": "Creating Talents",
-      "area": "leadership",
-      "type": "Publishing & creative delivery",
-      "image": "/assets/work/academic-interior-mockup.webp",
-      "role": "Amaan: client coordination, creative direction, review & delivery. Design execution: team.",
-      "scope": "Books · Brochure · Teaching materials",
-      "summary": "Coordinating a family of education books and communication materials.",
+      "id": "pack-01",
+      "title": "FAR Organics",
+      "area": "design",
+      "type": "Packaging family",
+      "image": "/assets/work/packaging-mockup.webp",
+      "role": "Selected packaging design from Amaanity’s archive.",
+      "scope": "Oil · Clay · Gel labels",
+      "summary": "A recognisable family with distinct product variants.",
       "facts": [
         [
-          "Relationship",
-          "Returning client · more than a year"
+          "System",
+          "Repeated label architecture"
         ],
         [
-          "Team",
-          "Two designers + one helper"
+          "Variants",
+          "Ingredient-led colour and imagery"
         ],
         [
-          "My role",
-          "Briefs, direction, reviews & delivery"
+          "Presentation",
+          "Bottle, clay-jar & gel-jar mockups"
         ]
       ],
       "caseStudy": {
-        "summary": "An ongoing publishing relationship, coordinated from the first brief to the final page.",
-        "challenge": "An ongoing education client needed books and communication materials across different programmes, subjects and student levels. The client was not a native English speaker, so the work began with careful clarification before it reached the team.",
-        "approach": "I managed the client relationship, clarified briefs, assigned work to two designers and a helper, set visual direction and checked pages. I collected revisions and prepared delivery, while the team handled most of the book design execution.",
-        "outcome": "The resulting collection spans exam books, programme workbooks, a brochure, posters and banners. Together, they show how one ongoing client relationship was supported across multiple creative formats."
+        "summary": "Using a shared label structure to organise a broad product family.",
+        "challenge": "The archive contains multiple oil, clay and gel variants. Each needs its own identity while remaining recognisable as part of the same brand.",
+        "approach": "The label designs repeat the brand position and product-name hierarchy while varying colours and ingredient imagery. Three mockup scenes show that structure across pump bottles, clay jars and gel jars.",
+        "outcome": "A family of oil, clay and gel labels with a repeated structure and distinct ingredient-led variants."
       },
       "gallery": [
         {
-          "src": "/assets/work/academic-interior-mockup.webp",
-          "caption": "Exam content and study-skills exercises, presented as open books.",
-          "kind": "Presentation mockup",
-          "label": "Academic interiors"
+          "src": "/assets/work/packaging-mockup.webp",
+          "label": "Pump-bottle collection",
+          "caption": "Cherry, chocolate and lavender label designs presented on conceptual pump bottles.",
+          "kind": "Presentation mockup"
         },
         {
-          "src": "/assets/work/happy-interior-mockup.webp",
-          "caption": "Learning objectives, discussion prompts and exercises in the Happy Vibes workbook.",
-          "kind": "Presentation mockup",
-          "label": "Workbook interiors"
+          "src": "/assets/work/mockups-v2/far-clay-jars.webp",
+          "label": "Clay jars",
+          "caption": "The original Bentonite Clay lid artwork presented on conceptual amber jars.",
+          "kind": "Presentation mockup"
         },
         {
-          "src": "/assets/work/happy-spread-original.webp",
-          "caption": "Read the original interior spread: lesson hierarchy, colour-coded exercises and reflection space.",
-          "kind": "Original artwork",
-          "label": "Original spread"
-        },
-        {
-          "src": "/assets/work/books-covers-mockup.webp",
-          "caption": "A family of covers across three education programmes.",
-          "kind": "Presentation mockup",
-          "label": "Cover collection"
-        },
-        {
-          "src": "/assets/work/brochure-mockup.webp",
-          "caption": "The broader offer presented through a brochure cover and interior spread.",
-          "kind": "Presentation mockup",
-          "label": "Brochure"
-        },
-        {
-          "src": "/assets/work/01_Creating_Talents/18.webp",
-          "caption": "Original brochure spread: programme information, photography and supporting benefits.",
-          "kind": "Original artwork",
-          "label": "Original artwork"
+          "src": "/assets/work/mockups-v2/far-aloe-jars.webp",
+          "label": "Aloe gel jars",
+          "caption": "The original Aloe Vera Gel label presented in a conceptual product scene.",
+          "kind": "Presentation mockup"
         }
       ],
       "tags": [
-        "print",
-        "team"
+        "design",
+        "print"
       ],
-      "clientContext": "Returning-client work · Ongoing relationship",
-      "feature": true
+      "clientContext": "",
+      "feature": false,
+      "mockupsOnly": true
     },
     {
-      "id": "digital-01",
-      "title": "QuickGrade",
-      "area": "digital",
-      "type": "Product direction & coordination",
-      "image": "/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
-      "role": "Amaan: project management, requirements, client communication & workflow review. UI design: designer. Development: two developers.",
-      "scope": "Requirements · UI direction · Organisation workflows · Testing",
-      "summary": "Turning assessment requirements into a connected product workflow.",
+      "id": "ecom-01",
+      "title": "KAPA phone cases",
+      "area": "design",
+      "type": "E-commerce listing images",
+      "image": "/assets/work/ecommerce/kapa-set.webp",
+      "role": "Amaan: listing image design, retouching and layout. Product and brand belong to their owners.",
+      "scope": "Listing images · Callouts · Retouching",
+      "summary": "Listing images that explain a product before anyone reads the description.",
       "facts": [
         [
-          "Team",
-          "One UI designer + two developers"
+          "Format",
+          "Vertical images for online listings"
         ],
         [
-          "Design stage",
-          "One month"
+          "Colours",
+          "Four product colours, one layout"
         ],
         [
-          "Development",
-          "Approximately three to four months"
+          "Work",
+          "Retouching, callouts & layout"
         ]
       ],
       "caseStudy": {
-        "summary": "Coordinating an AI-assisted assessment platform for teachers, students and schools.",
-        "challenge": "A teacher with 50 students taking two tests a week can face 100 papers to assess and record. QuickGrade was designed to help manage handwritten-test uploads, grading, results and review in one platform. That workload is an illustration of the problem, not a measured project result.",
-        "approach": "As the assigned project manager, I translated client instructions into feature lists, flows and explanations for the designer and developers. I coordinated client feedback through design and development, proposed organisation accounts early, checked workflows and followed issues through to fixes.",
-        "outcome": "The project connected teacher workflows, student review and school-level administration. The core system was largely complete at the earlier project handoff, with finishing work remaining; the screens shown here are the interface designs from the shared Figma file."
+        "summary": "A set of listing images that shows what a phone case is made of, how it protects and how it fits.",
+        "challenge": "Shoppers scroll quickly and often look at the pictures first. Each image has to make one point about the product and still be readable on a phone.",
+        "approach": "Each image carries one message: the material, the raised edges, or the drop protection. A bold headline comes first, then short callouts that point to the exact part of the case. The layout stays the same across four colours, and the accent colour changes to match the product.",
+        "outcome": "A repeatable image set for four colour options. A kettle listing image is included to show the same approach on a different product."
       },
       "gallery": [
         {
-          "src": "/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
-          "label": "Teacher dashboard",
-          "caption": "Teacher dashboard design: uploaded tests, grading status, performance and pending reviews in one view.",
-          "kind": "Figma interface design"
+          "src": "/assets/work/ecommerce/kapa-02.webp",
+          "label": "Material",
+          "caption": "The main feature image: woven fabric, grip and leather base, each with its own callout.",
+          "kind": "Original artwork"
         },
         {
-          "src": "/assets/work/quickgrade/quickgrade-upload-v4.webp",
-          "label": "Upload & assess",
-          "caption": "The upload design brings student work, the test and supporting elaborations into one workflow.",
-          "kind": "Figma interface design"
+          "src": "/assets/work/ecommerce/kapa-03.webp",
+          "label": "Raised edges",
+          "caption": "Two callouts show where the case protects the screen and the camera.",
+          "kind": "Original artwork"
         },
         {
-          "src": "/assets/work/quickgrade/quickgrade-review-v4.webp",
-          "label": "Review & feedback",
-          "caption": "The review design connects answers, expected responses, AI suggestions and comments.",
-          "kind": "Figma interface design"
+          "src": "/assets/work/ecommerce/kapa-04.webp",
+          "label": "Drop protection",
+          "caption": "A close crop of the corner, with the protection details in one panel.",
+          "kind": "Original artwork"
+        },
+        {
+          "src": "/assets/work/ecommerce/kapa-colours.webp",
+          "label": "Four colours",
+          "caption": "The same layout across black, blue, green and orange.",
+          "kind": "Original artwork"
+        },
+        {
+          "src": "/assets/work/ecommerce/kettle-material.webp",
+          "label": "Kettle listing",
+          "caption": "A listing image for a Chantal kettle: material and finish callouts around the product.",
+          "kind": "Original artwork"
         }
       ],
       "tags": [
-        "team"
+        "design",
+        "online"
       ],
-      "clientContext": "Digital product · Client / design / development",
+      "clientContext": "",
       "feature": true,
-      "decisions": [
-        {
-          "title": "School and organisation accounts",
-          "text": "I proposed organisation accounts early, so schools could manage teachers, students, classes and subjects within a linked structure."
-        },
-        {
-          "title": "Teacher review and corrections",
-          "text": "The workflow includes student appeals and teacher review, correction and comments. Meaning-based grading still needed a clear human review path."
-        },
-        {
-          "title": "Upload and grading checks",
-          "text": "I reported bulk-upload failures, incorrect grades and tests that uploaded without reaching the AI component, then followed fixes with developers and updated the client."
-        }
-      ]
+      "note": "Original listing artwork. Product names and brands belong to their respective owners."
     },
     {
       "id": "brand-01",
@@ -269,6 +252,275 @@ window.PORTFOLIO = {
       "feature": true
     },
     {
+      "id": "lead-01",
+      "title": "Creating Talents",
+      "area": "leadership",
+      "type": "Publishing & creative delivery",
+      "image": "/assets/work/academic-interior-mockup.webp",
+      "role": "Amaan: client coordination, creative direction, review & delivery. Design execution: team.",
+      "scope": "Books · Brochure · Teaching materials",
+      "summary": "Coordinating a family of education books and communication materials.",
+      "facts": [
+        [
+          "Relationship",
+          "Returning client · more than a year"
+        ],
+        [
+          "Team",
+          "Two designers + one helper"
+        ],
+        [
+          "My role",
+          "Briefs, direction, reviews & delivery"
+        ]
+      ],
+      "caseStudy": {
+        "summary": "An ongoing publishing relationship, coordinated from the first brief to the final page.",
+        "challenge": "An ongoing education client needed books and communication materials across different programmes, subjects and student levels. The client was not a native English speaker, so the work began with careful clarification before it reached the team.",
+        "approach": "I managed the client relationship, clarified briefs, assigned work to two designers and a helper, set visual direction and checked pages. I collected revisions and prepared delivery, while the team handled most of the book design execution.",
+        "outcome": "The resulting collection spans exam books, programme workbooks, a brochure, posters and banners. Together, they show how one ongoing client relationship was supported across multiple creative formats."
+      },
+      "gallery": [
+        {
+          "src": "/assets/work/academic-interior-mockup.webp",
+          "caption": "Exam content and study-skills exercises, presented as open books.",
+          "kind": "Presentation mockup",
+          "label": "Academic interiors"
+        },
+        {
+          "src": "/assets/work/happy-interior-mockup.webp",
+          "caption": "Learning objectives, discussion prompts and exercises in the Happy Vibes workbook.",
+          "kind": "Presentation mockup",
+          "label": "Workbook interiors"
+        },
+        {
+          "src": "/assets/work/happy-spread-original.webp",
+          "caption": "Read the original interior spread: lesson hierarchy, colour-coded exercises and reflection space.",
+          "kind": "Original artwork",
+          "label": "Original spread"
+        },
+        {
+          "src": "/assets/work/books-covers-mockup.webp",
+          "caption": "A family of covers across three education programmes.",
+          "kind": "Presentation mockup",
+          "label": "Cover collection"
+        },
+        {
+          "src": "/assets/work/brochure-mockup.webp",
+          "caption": "The broader offer presented through a brochure cover and interior spread.",
+          "kind": "Presentation mockup",
+          "label": "Brochure"
+        },
+        {
+          "src": "/assets/work/01_Creating_Talents/18.webp",
+          "caption": "Original brochure spread: programme information, photography and supporting benefits.",
+          "kind": "Original artwork",
+          "label": "Original artwork"
+        }
+      ],
+      "tags": [
+        "print",
+        "team"
+      ],
+      "clientContext": "Returning-client work · Ongoing relationship",
+      "feature": true
+    },
+    {
+      "id": "social-02",
+      "title": "Spartan gym templates",
+      "area": "design",
+      "type": "Social media design",
+      "image": "/assets/work/social/spartan-set.webp",
+      "role": "Amaan: social template design and layout. Photography is stock.",
+      "scope": "Square social post templates",
+      "summary": "A set of gym post templates with bold headlines and one shared look.",
+      "facts": [
+        [
+          "Format",
+          "Square social posts"
+        ],
+        [
+          "Set",
+          "21 post templates"
+        ],
+        [
+          "Look",
+          "Black, white & deep red"
+        ]
+      ],
+      "caseStudy": {
+        "summary": "Reusable social posts for a gym: offers, motivation, schedules and class announcements.",
+        "challenge": "A gym posts often and about different things: offers, class times, motivation. The posts need to vary without looking like they come from different places.",
+        "approach": "Every template uses the same heavy headline type, deep red overlay and logo position. The crop, frame and pattern change from post to post, so the feed has variety and still reads as one brand.",
+        "outcome": "A set of 21 square templates. New posts can be made by changing the headline and the photo."
+      },
+      "gallery": [
+        {
+          "src": "/assets/work/social/spartan-set.webp",
+          "label": "The set",
+          "caption": "Six of the 21 templates side by side.",
+          "kind": "Original artwork"
+        },
+        {
+          "src": "/assets/work/social/spartan-no-more-excuses.webp",
+          "label": "Motivation",
+          "caption": "A headline post with the photo cropped to leave room for type.",
+          "kind": "Original artwork"
+        },
+        {
+          "src": "/assets/work/social/spartan-back-to-school.webp",
+          "label": "Offer",
+          "caption": "An offer post with the discount in its own frame.",
+          "kind": "Original artwork"
+        },
+        {
+          "src": "/assets/work/social/spartan-trainings.webp",
+          "label": "Announcement",
+          "caption": "A class announcement with the headline set over the photo.",
+          "kind": "Original artwork"
+        },
+        {
+          "src": "/assets/work/social/spartan-join-now.webp",
+          "label": "Call to join",
+          "caption": "A post with two messages: the goal at the top, the action at the bottom.",
+          "kind": "Original artwork"
+        }
+      ],
+      "tags": [
+        "design",
+        "online"
+      ],
+      "clientContext": "",
+      "feature": true,
+      "note": "Original template artwork with stock photography."
+    },
+    {
+      "id": "enno-01",
+      "title": "EnnoShi",
+      "area": "design",
+      "type": "Brand applications",
+      "image": "/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
+      "role": "Identity, brand guidelines & mockups: Amaan.",
+      "scope": "Identity · Packaging · Applications",
+      "summary": "Extending one identity across product and communication formats.",
+      "facts": [
+        [
+          "Contribution",
+          "Identity & application design"
+        ],
+        [
+          "Touchpoints",
+          "Packaging, stationery & signage"
+        ],
+        [
+          "Presentation",
+          "Three brand-application mockups"
+        ]
+      ],
+      "caseStudy": {
+        "summary": "A consistent identity carried into different brand applications.",
+        "challenge": "A product brand needs to remain recognisable as its identity moves between packaging, business communication and a physical environment.",
+        "approach": "I created the identity, guidelines and original application mockups. This selected presentation combines the original business-card mockup with new conceptual carton and signage scenes based on that identity.",
+        "outcome": "A consistent visual identity demonstrated across carton packaging, business cards and a conceptual showroom setting."
+      },
+      "gallery": [
+        {
+          "src": "/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
+          "label": "Retail cartons",
+          "caption": "A conceptual carton pair using the existing EnnoShi identity and packaging direction.",
+          "kind": "Presentation mockup"
+        },
+        {
+          "src": "/assets/work/04_EnnoShi/05.webp",
+          "label": "Business cards",
+          "caption": "The supplied business-card mockup carries the identity across positive and negative treatments.",
+          "kind": "Designer-created mockup"
+        },
+        {
+          "src": "/assets/work/mockups-v2/ennoshi-showroom-sign.webp",
+          "label": "Showroom signage",
+          "caption": "The existing identity visualised as dimensional lettering in a conceptual showroom entrance.",
+          "kind": "Presentation mockup"
+        }
+      ],
+      "tags": [
+        "design",
+        "print"
+      ],
+      "clientContext": "",
+      "feature": false,
+      "mockupsOnly": true
+    },
+    {
+      "id": "digital-01",
+      "title": "QuickGrade",
+      "area": "digital",
+      "type": "Product direction & coordination",
+      "image": "/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
+      "role": "Amaan: project management, requirements, client communication & workflow review. UI design: designer. Development: two developers.",
+      "scope": "Requirements · UI direction · Organisation workflows · Testing",
+      "summary": "Turning assessment requirements into a connected product workflow.",
+      "facts": [
+        [
+          "Team",
+          "One UI designer + two developers"
+        ],
+        [
+          "Design stage",
+          "One month"
+        ],
+        [
+          "Development",
+          "Approximately three to four months"
+        ]
+      ],
+      "caseStudy": {
+        "summary": "Coordinating an AI-assisted assessment platform for teachers, students and schools.",
+        "challenge": "A teacher with 50 students taking two tests a week can face 100 papers to assess and record. QuickGrade was designed to help manage handwritten-test uploads, grading, results and review in one platform. That workload is an illustration of the problem, not a measured project result.",
+        "approach": "As the assigned project manager, I translated client instructions into feature lists, flows and explanations for the designer and developers. I coordinated client feedback through design and development, proposed organisation accounts early, checked workflows and followed issues through to fixes.",
+        "outcome": "The project connected teacher workflows, student review and school-level administration. The core system was largely complete at the earlier project handoff, with finishing work remaining; the screens shown here are the interface designs from the shared Figma file."
+      },
+      "gallery": [
+        {
+          "src": "/assets/work/quickgrade/quickgrade-dashboard-v4.webp",
+          "label": "Teacher dashboard",
+          "caption": "Teacher dashboard design: uploaded tests, grading status, performance and pending reviews in one view.",
+          "kind": "Figma interface design"
+        },
+        {
+          "src": "/assets/work/quickgrade/quickgrade-upload-v4.webp",
+          "label": "Upload & assess",
+          "caption": "The upload design brings student work, the test and supporting elaborations into one workflow.",
+          "kind": "Figma interface design"
+        },
+        {
+          "src": "/assets/work/quickgrade/quickgrade-review-v4.webp",
+          "label": "Review & feedback",
+          "caption": "The review design connects answers, expected responses, AI suggestions and comments.",
+          "kind": "Figma interface design"
+        }
+      ],
+      "tags": [
+        "team"
+      ],
+      "clientContext": "Digital product · Client / design / development",
+      "feature": true,
+      "decisions": [
+        {
+          "title": "School and organisation accounts",
+          "text": "I proposed organisation accounts early, so schools could manage teachers, students, classes and subjects within a linked structure."
+        },
+        {
+          "title": "Teacher review and corrections",
+          "text": "The workflow includes student appeals and teacher review, correction and comments. Meaning-based grading still needed a clear human review path."
+        },
+        {
+          "title": "Upload and grading checks",
+          "text": "I reported bulk-upload failures, incorrect grades and tests that uploaded without reaching the AI component, then followed fixes with developers and updated the client."
+        }
+      ]
+    },
+    {
       "id": "print-01",
       "title": "De Fontein · Learning in print",
       "area": "design",
@@ -337,176 +589,6 @@ window.PORTFOLIO = {
       "feature": true
     },
     {
-      "id": "social-01",
-      "title": "Copacetic Connections",
-      "area": "design",
-      "type": "Brand repositioning",
-      "image": "/assets/work/mockups-v2/copacetic-glass-sign.webp",
-      "role": "Identity and application design: Amaanity.",
-      "scope": "Identity · Concepts · Applications",
-      "summary": "Moving beyond a niche while keeping familiar brand cues.",
-      "facts": [
-        [
-          "Brief",
-          "From craft beer to broader consulting"
-        ],
-        [
-          "Visual cues",
-          "Coral, aquamarine & a friendly symbol"
-        ],
-        [
-          "Deliverables",
-          "Identity and application kit"
-        ]
-      ],
-      "caseStudy": {
-        "summary": "A consulting rebrand built around continuity and a broader audience.",
-        "challenge": "The client wanted to move away from craft-beer associations while retaining colours they liked. Their brief called for a friendly identity and a wider marketing-and-sales audience.",
-        "approach": "The visual exploration considered different marks before developing the thumb-led identity. Logo variations and application examples show how the chosen direction works across formats.",
-        "outcome": "An identity and application set that retains the client’s familiar colours while supporting a broader consulting audience."
-      },
-      "gallery": [
-        {
-          "src": "/assets/work/mockups-v2/copacetic-glass-sign.webp",
-          "label": "Glass signage",
-          "caption": "The existing identity applied to a conceptual consulting-office glass entrance.",
-          "kind": "Presentation mockup"
-        },
-        {
-          "src": "/assets/work/copacetic-mockup.webp",
-          "label": "Stationery",
-          "caption": "A conceptual stationery set using the thumb-led identity and its coral and teal palette.",
-          "kind": "Presentation mockup"
-        },
-        {
-          "src": "/assets/work/03_Copacetic_Connections/05.webp",
-          "label": "Branded totes",
-          "caption": "The supplied tote mockup shows the circular identity on two colour variants.",
-          "kind": "Designer-created mockup"
-        }
-      ],
-      "tags": [
-        "design"
-      ],
-      "clientContext": "",
-      "feature": false,
-      "mockupsOnly": true
-    },
-    {
-      "id": "pack-01",
-      "title": "FAR Organics",
-      "area": "design",
-      "type": "Packaging family",
-      "image": "/assets/work/packaging-mockup.webp",
-      "role": "Selected packaging design from Amaanity’s archive.",
-      "scope": "Oil · Clay · Gel labels",
-      "summary": "A recognisable family with distinct product variants.",
-      "facts": [
-        [
-          "System",
-          "Repeated label architecture"
-        ],
-        [
-          "Variants",
-          "Ingredient-led colour and imagery"
-        ],
-        [
-          "Presentation",
-          "Bottle, clay-jar & gel-jar mockups"
-        ]
-      ],
-      "caseStudy": {
-        "summary": "Using a shared label structure to organise a broad product family.",
-        "challenge": "The archive contains multiple oil, clay and gel variants. Each needs its own identity while remaining recognisable as part of the same brand.",
-        "approach": "The label designs repeat the brand position and product-name hierarchy while varying colours and ingredient imagery. Three mockup scenes show that structure across pump bottles, clay jars and gel jars.",
-        "outcome": "A family of oil, clay and gel labels with a repeated structure and distinct ingredient-led variants."
-      },
-      "gallery": [
-        {
-          "src": "/assets/work/packaging-mockup.webp",
-          "label": "Pump-bottle collection",
-          "caption": "Cherry, chocolate and lavender label designs presented on conceptual pump bottles.",
-          "kind": "Presentation mockup"
-        },
-        {
-          "src": "/assets/work/mockups-v2/far-clay-jars.webp",
-          "label": "Clay jars",
-          "caption": "The original Bentonite Clay lid artwork presented on conceptual amber jars.",
-          "kind": "Presentation mockup"
-        },
-        {
-          "src": "/assets/work/mockups-v2/far-aloe-jars.webp",
-          "label": "Aloe gel jars",
-          "caption": "The original Aloe Vera Gel label presented in a conceptual product scene.",
-          "kind": "Presentation mockup"
-        }
-      ],
-      "tags": [
-        "design",
-        "print"
-      ],
-      "clientContext": "",
-      "feature": false,
-      "mockupsOnly": true
-    },
-    {
-      "id": "enno-01",
-      "title": "EnnoShi",
-      "area": "design",
-      "type": "Brand applications",
-      "image": "/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
-      "role": "Identity, brand guidelines & mockups: Amaan.",
-      "scope": "Identity · Packaging · Applications",
-      "summary": "Extending one identity across product and communication formats.",
-      "facts": [
-        [
-          "Contribution",
-          "Identity & application design"
-        ],
-        [
-          "Touchpoints",
-          "Packaging, stationery & signage"
-        ],
-        [
-          "Presentation",
-          "Three brand-application mockups"
-        ]
-      ],
-      "caseStudy": {
-        "summary": "A consistent identity carried into different brand applications.",
-        "challenge": "A product brand needs to remain recognisable as its identity moves between packaging, business communication and a physical environment.",
-        "approach": "I created the identity, guidelines and original application mockups. This selected presentation combines the original business-card mockup with new conceptual carton and signage scenes based on that identity.",
-        "outcome": "A consistent visual identity demonstrated across carton packaging, business cards and a conceptual showroom setting."
-      },
-      "gallery": [
-        {
-          "src": "/assets/work/mockups-v2/ennoshi-retail-cartons.webp",
-          "label": "Retail cartons",
-          "caption": "A conceptual carton pair using the existing EnnoShi identity and packaging direction.",
-          "kind": "Presentation mockup"
-        },
-        {
-          "src": "/assets/work/04_EnnoShi/05.webp",
-          "label": "Business cards",
-          "caption": "The supplied business-card mockup carries the identity across positive and negative treatments.",
-          "kind": "Designer-created mockup"
-        },
-        {
-          "src": "/assets/work/mockups-v2/ennoshi-showroom-sign.webp",
-          "label": "Showroom signage",
-          "caption": "The existing identity visualised as dimensional lettering in a conceptual showroom entrance.",
-          "kind": "Presentation mockup"
-        }
-      ],
-      "tags": [
-        "design",
-        "print"
-      ],
-      "clientContext": "",
-      "feature": false,
-      "mockupsOnly": true
-    },
-    {
       "id": "bluoom-01",
       "title": "Bluoom",
       "area": "design",
@@ -552,6 +634,62 @@ window.PORTFOLIO = {
           "src": "/assets/work/08_Bluoom_Reserve/02.webp",
           "label": "Business cards",
           "caption": "The supplied business-card mockup shows the identity across front and back applications.",
+          "kind": "Designer-created mockup"
+        }
+      ],
+      "tags": [
+        "design"
+      ],
+      "clientContext": "",
+      "feature": false,
+      "mockupsOnly": true
+    },
+    {
+      "id": "social-01",
+      "title": "Copacetic Connections",
+      "area": "design",
+      "type": "Brand repositioning",
+      "image": "/assets/work/mockups-v2/copacetic-glass-sign.webp",
+      "role": "Identity and application design: Amaanity.",
+      "scope": "Identity · Concepts · Applications",
+      "summary": "Moving beyond a niche while keeping familiar brand cues.",
+      "facts": [
+        [
+          "Brief",
+          "From craft beer to broader consulting"
+        ],
+        [
+          "Visual cues",
+          "Coral, aquamarine & a friendly symbol"
+        ],
+        [
+          "Deliverables",
+          "Identity and application kit"
+        ]
+      ],
+      "caseStudy": {
+        "summary": "A consulting rebrand built around continuity and a broader audience.",
+        "challenge": "The client wanted to move away from craft-beer associations while retaining colours they liked. Their brief called for a friendly identity and a wider marketing-and-sales audience.",
+        "approach": "The visual exploration considered different marks before developing the thumb-led identity. Logo variations and application examples show how the chosen direction works across formats.",
+        "outcome": "An identity and application set that retains the client’s familiar colours while supporting a broader consulting audience."
+      },
+      "gallery": [
+        {
+          "src": "/assets/work/mockups-v2/copacetic-glass-sign.webp",
+          "label": "Glass signage",
+          "caption": "The existing identity applied to a conceptual consulting-office glass entrance.",
+          "kind": "Presentation mockup"
+        },
+        {
+          "src": "/assets/work/copacetic-mockup.webp",
+          "label": "Stationery",
+          "caption": "A conceptual stationery set using the thumb-led identity and its coral and teal palette.",
+          "kind": "Presentation mockup"
+        },
+        {
+          "src": "/assets/work/03_Copacetic_Connections/05.webp",
+          "label": "Branded totes",
+          "caption": "The supplied tote mockup shows the circular identity on two colour variants.",
           "kind": "Designer-created mockup"
         }
       ],
@@ -689,7 +827,7 @@ window.PORTFOLIO = {
     },
     {
       "title": "Production coordination",
-      "text": "As a Game Producer at Game District, I coordinate artists, designers, developers, and QA through handoffs, blockers, and releases."
+      "text": "As a Game Producer at Game District, I coordinated artists, designers, developers, and QA through handoffs, blockers, and releases."
     }
   ],
   "filters": [
@@ -704,6 +842,10 @@ window.PORTFOLIO = {
     {
       "id": "print",
       "title": "Print & packaging"
+    },
+    {
+      "id": "online",
+      "title": "Social & e-commerce"
     },
     {
       "id": "team",
@@ -744,7 +886,7 @@ window.PORTFOLIO = {
         "Brand guidelines and practical applications",
         "Packaging and label design"
       ],
-      "process": "I developed the identity and brand guidelines for WestVue and created application mockups for EnnoShi.",
+      "process": "I developed the identity and brand guidelines for WestVue, and the identity, guidelines and application mockups for EnnoShi.",
       "brief": "Identity & guidelines",
       "projects": [
         "brand-01",
@@ -755,20 +897,21 @@ window.PORTFOLIO = {
       ]
     },
     {
-      "id": "books-educational-design",
-      "title": "Publishing & education",
-      "description": "Book layouts, learning materials, and coordinated design delivery.",
-      "intro": "I direct publishing work and keep multi-format collections consistent.",
+      "id": "social-ecommerce",
+      "title": "Social media & e-commerce",
+      "description": "Listing images, storefront visuals, and post templates.",
+      "intro": "I make product images and social posts that are quick to understand on a phone.",
       "deliverables": [
-        "Book covers and interior layout",
-        "Typesetting and page systems",
-        "Original illustrations and educational graphics",
-        "Proofreading, print-ready PDFs and printer coordination"
+        "Product listing images and callouts",
+        "Product photo retouching and cut-outs",
+        "Social post and campaign templates",
+        "Banners and storefront visuals"
       ],
-      "process": "I clarified briefs, assigned work to two designers and a helper, reviewed pages, and managed revisions and final delivery.",
-      "brief": "Creative direction & review",
+      "process": "I spent two years at AUJ Group producing visuals and listings for Daraz, Shopify, Facebook and Instagram, and later made recurring campaign and social visuals at AS Group.",
+      "brief": "Product images & reusable templates",
       "projects": [
-        "lead-01"
+        "ecom-01",
+        "social-02"
       ]
     },
     {
@@ -792,19 +935,40 @@ window.PORTFOLIO = {
       ]
     },
     {
-      "id": "game-art-assets",
-      "title": "Game production",
-      "description": "Cross-functional coordination from concept to release.",
-      "intro": "I connect visual requirements, development work, and production priorities.",
+      "id": "books-educational-design",
+      "title": "Publishing & education",
+      "description": "Book layouts, learning materials, and coordinated design delivery.",
+      "intro": "I direct publishing work and keep multi-format collections consistent.",
       "deliverables": [
-        "Production planning",
-        "Visual handoffs",
-        "Blocker and dependency tracking",
-        "Cross-functional reviews"
+        "Book covers and interior layout",
+        "Typesetting and page systems",
+        "Original illustrations and educational graphics",
+        "Proofreading, print-ready PDFs and printer coordination"
       ],
-      "process": "At Game District, I coordinate artists, designers, developers, and QA, track dependencies, and review post-launch feedback.",
-      "brief": "Coordination, not an individual art credit",
-      "projects": []
+      "process": "I clarified briefs, assigned work to two designers and a helper, reviewed pages, and managed revisions and final delivery.",
+      "brief": "Creative direction & review",
+      "projects": [
+        "lead-01"
+      ]
+    },
+    {
+      "id": "team-leadership",
+      "title": "Creative team leadership",
+      "description": "Briefs, priorities, reviews, and delivery for design and product teams.",
+      "intro": "I turn a client’s request into a clear brief, then keep designers and developers moving until it’s delivered.",
+      "deliverables": [
+        "Client briefs and creative direction",
+        "Task planning, priorities and deadlines",
+        "Design reviews and quality checks",
+        "Website and app projects, delivered through a team"
+      ],
+      "process": "I led six designers and content managers at AS Group, coordinated education and digital projects for Stichting Creating Talents in Amsterdam, and have run projects with up to ten people through Amaanity.",
+      "brief": "Clear briefs, regular reviews & on-time delivery",
+      "projects": [
+        "lead-01",
+        "digital-01",
+        "print-01"
+      ]
     },
     {
       "id": "illustration",
@@ -819,7 +983,87 @@ window.PORTFOLIO = {
       ],
       "process": "My publishing work includes coordinating illustrated educational materials and checking how artwork works with the page design.",
       "brief": "Direction & collaboration",
+      "projects": [
+        "lead-01",
+        "print-01"
+      ]
+    },
+    {
+      "id": "game-art-assets",
+      "title": "Game production",
+      "description": "Cross-functional coordination from concept to release.",
+      "intro": "I connect visual requirements, development work, and production priorities.",
+      "deliverables": [
+        "Production planning",
+        "Visual handoffs",
+        "Blocker and dependency tracking",
+        "Cross-functional reviews"
+      ],
+      "process": "At Game District, from April to November 2026, I coordinated artists, designers, developers, and QA, tracked dependencies, and reviewed post-launch feedback. My team also came 2nd of 55 in the studio’s three-day AI-thon with a 2D kids’ game.",
+      "brief": "Keeping art, design, development and QA in step",
       "projects": []
     }
+  ],
+  "needs": [
+    {
+      "need": "A brand people recognise",
+      "text": "Logo, colours, type and clear guidelines your team can follow.",
+      "href": "/services/brand-identity/",
+      "image": "/assets/work/02_WestVue/08.webp"
+    },
+    {
+      "need": "Packaging for a product range",
+      "text": "Labels and cartons that look like one family on the shelf.",
+      "href": "/projects/pack-01/",
+      "image": "/assets/work/packaging-mockup.webp"
+    },
+    {
+      "need": "Product images for an online shop",
+      "text": "Listing images with feature callouts, clean cut-outs and retouching.",
+      "href": "/projects/ecom-01/",
+      "image": "/assets/work/ecommerce/kapa-set.webp"
+    },
+    {
+      "need": "Social posts that match your brand",
+      "text": "Reusable post templates, so every new post takes less work.",
+      "href": "/projects/social-02/",
+      "image": "/assets/work/social/spartan-set.webp"
+    },
+    {
+      "need": "Menus, brochures, posters or manuals",
+      "text": "Layouts that are easy to read and ready for the printer.",
+      "href": "/services/print-design/",
+      "image": "/assets/work/mockups-v3/cafe-menu-pair.webp"
+    },
+    {
+      "need": "Books and learning materials",
+      "text": "Covers, page layouts and exercises, kept consistent across a series.",
+      "href": "/services/books-educational-design/",
+      "image": "/assets/work/academic-interior-mockup.webp"
+    },
+    {
+      "need": "Someone to run the creative team",
+      "text": "I’ve led six designers and content managers, and coordinated ten people on one project.",
+      "href": "/services/team-leadership/",
+      "image": "/assets/work/quickgrade/quickgrade-dashboard-v4.webp"
+    }
+  ],
+  "results": [
+    [
+      "300+",
+      "international clients served since 2021"
+    ],
+    [
+      "200+",
+      "five-star reviews as a Fiverr Level 2 Seller"
+    ],
+    [
+      "2nd of 55",
+      "teams at Game District’s three-day AI-thon, for a 2D kids’ game"
+    ],
+    [
+      "12 months",
+      "from Senior Graphic Designer to Creative Team Lead at AS Group"
+    ]
   ]
 };

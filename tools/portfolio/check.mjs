@@ -39,7 +39,7 @@ for(const file of files.filter(f=>f.endsWith('.html'))){
   if(el.tagName==='IMG'){assert(el.hasAttribute('alt'),file);images++;}
  }
 }
-const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');assert.equal(hash(path.join(root,'assets/resumes/Amaans-Resume.pdf')),'2295510663abe1228e3cef647dda1677aa29d06304a7b0a51fa9a3dcbfbb0b66');
+const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');assert.equal(hash(path.join(root,'assets/resumes/Amaans-Resume.pdf')),'eaae4d0daf116b2ce1f5d988ac7c3072e783c58714897a6726cd6f55982e6fc3');
 const script=fs.readFileSync(path.join(root,'app.js'),'utf8');assert(!script.includes('resumeDialog'));new vm.Script(script);new vm.Script(fs.readFileSync(path.join(root,'image-assets.js'),'utf8'));new vm.Script(fs.readFileSync(path.join(root,'content.js'),'utf8'));
 const boot=fs.readFileSync(path.join(root,'index.html'),'utf8').match(/<script>([\s\S]*?)<\/script>/)[1];
 for(const [saved,device,expected,blocked] of [[null,true,true,false],[null,false,false,false],['light',true,false,false],['dark',false,true,false],['invalid',true,true,false],[null,true,true,true]]){let actual;const context={document:{documentElement:{classList:{toggle(k,v){actual=v;}}},querySelector(){return {}; }},localStorage:{getItem(){if(blocked)throw Error('blocked');return saved;}},window:{matchMedia:()=>({matches:device})}};vm.runInNewContext(boot,context);assert.equal(actual,expected);}
